@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Costumer_Section</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  </head>
+  <body>
+
+    <div class="costumer_section">
+      <div class="costumer_data">
+        <div class="costumer_heading">
+          <h1>Over 1,000+ costumer with positive vibes. </h1>
+        </div>
+        <div class="costumer_para">
+          <p>Unleash limitless listening across mobile, speakers, and more.</p>
+        </div>
+
+           <div class="costumer_container">
+            <div class="swiper mySwiper customerSwiper">
+              <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                  <div class="customer_box">
+                    <img src="images/costumer_1.png" alt="">
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="customer_box">
+                    <img src="images/costumer_2.png" alt="">
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="customer_box">
+                    <img src="images/costumer_3.png" alt="">
+                  </div>
+                </div>
+
+              </div>
+              <div class="swiper-button-next cus_next"><i class="fa-solid fa-circle-play"></i></div>
+              <div class="swiper-button-prev cus_prev"><i class="fa-solid fa-circle-play play_left"></i></div>
+            </div>
+           </div>
+           
+      </div>
+    </div>
+    
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".customerSwiper", {
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 1,
+          spaceBetween: 20,
+        },
+        650: {
+          slidesPerView: 2,
+          spaceBetween: 20,
+        },
+        950: {
+          slidesPerView: 3,
+          spaceBetween: 25,
+        },
+      },
+    });
+  </script>
+
+  </body>
+</html>

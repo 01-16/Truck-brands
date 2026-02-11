@@ -1,0 +1,67 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.tale_icons_main {
+  width: 100%;
+  background-color: #ffffff;
+}
+.tale_icons_items {
+  width: 100%;
+  max-width: 1036px;
+  margin: 0 auto;
+  padding: 3.5rem 20px;
+}
+.tale_boxes {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.tale_box {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  gap: 0 10px;
+}
+.tale_box img {
+  width: 50px;
+  height: 50px;
+}
+.tale_box p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111111;
+  line-height: 1.2;
+}
+
+@media screen and (max-width: 1100px) {
+  .tale_box p {
+    font-size: 18px;
+  }
+}
+@media screen and (max-width: 950px) {
+  .tale_box p {
+    font-size: 13px;
+  }
+}
+@media screen and (max-width: 650px) {
+  .tale_boxes {
+    overflow-x: auto;
+    white-space: nowrap;
+    display: block;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .tale_box {
+    display: inline-flex;
+    width: 100%;
+    max-width: 240px;
+  }
+  .tale_box p {
+    font-size: 18px;
+  }
+}

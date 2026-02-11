@@ -1,0 +1,123 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.costumer_section {
+  width: 100%;
+  background-color: #f7f1f9;
+}
+.costumer_data {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 4rem 20px;
+  text-align: center;
+}
+.costumer_heading h1 {
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #5c3a92;
+  margin: 0 0 10px;
+}
+.costumer_para p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #000000;
+  margin: 0;
+}
+.costumer_container {
+  width: 100%;
+  margin-top: 3rem;
+}
+
+.customer_box {
+  width: 100%;
+}
+.customer_box img {
+  width: 100%;
+  object-fit: cover;
+}
+.play_left{
+  transform: rotate(-180deg);
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  content: none !important;
+}
+
+.cus_next i,
+.cus_prev i {
+  font-size: 40px;
+  color: #5C3A92;
+}
+
+@media (max-width: 1280px) {
+
+  .costumer_heading h1 {
+    font-size: 48px;
+  }
+
+}
+
+@media (max-width: 650px) {
+  .cus_next i,
+  .cus_prev i {
+    font-size: 30px;
+    color: #5C3A92;
+  }
+  .costumer_heading {
+    margin-bottom: 10px;
+  }
+  .costumer_heading h1 {
+    font-size: 30px;
+  }
+  .costumer_container {
+    position: relative;
+  }
+  .costumer_container button {
+    background: none;
+  }
+  .costumer_data {
+    padding: 4rem 20px;
+  }
+  .costumer_items {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 16px;
+    padding: 10px 0;
+    scrollbar-width: none;
+    margin-top: 1rem;
+  }
+  .costumer_items::-webkit-scrollbar {
+    display: none;
+  }
+  .customer_box {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    overflow: hidden;
+  }
+  .arrow {
+    display: block;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+    border: none;
+    font-size: 20px;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  .arrow.left {
+    left: -35px;
+  }
+  .arrow.right {
+    right: -35px;
+  }
+}

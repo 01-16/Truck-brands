@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faq_Section</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+  </head>
+  <body>
+ 
+     <div class="faq_main">
+       <div class="faq_data">
+        <div class="container">
+          <div class="left">
+            <div class="faq_heading">
+              <h1>Frequently Asked Question </h1>
+            </div> 
+          </div>
+          <div class="right" id="faq-container">
+            <div class="faq open">
+              <div class="faq-title">
+                <span>What payment methods do you accept for online purchases?</span>
+                <span class="icon">–</span>
+              </div>
+              <div class="faq-answer">
+                <p>We accept all major credit cards, PayPal, and Apple Pay for your convenience. Yes, once your order ships, you'll receive a tracking number via email. Yes, we have a rewards program where you can earn points for every purchase.</p>
+              </div>
+            </div>
+            <div class="faq">
+              <div class="faq-title">
+                <span>How long does shipping usually take?</span>
+                <span class="icon">+</span>
+              </div>
+              <div class="faq-answer">Shipping usually takes 3-7 business days depending on your location.</div>
+            </div>
+            <div class="faq">
+              <div class="faq-title">
+                <span>Can I return an item if I'm not satisfied?</span>
+                <span class="icon">+</span>
+              </div>
+              <div class="faq-answer">Yes, returns are accepted within 30 days of delivery in original condition.</div>
+            </div>
+            <div class="faq">
+              <div class="faq-title">
+                <span>Do you offer gift cards?</span>
+                <span class="icon">+</span>
+              </div>
+              <div class="faq-answer">Yes, we offer digital gift cards in various amounts.</div>
+            </div>
+            <div class="faq">
+              <div class="faq-title">
+                <span>Is there a loyalty program for frequent shoppers?</span>
+                <span class="icon">+</span>
+              </div>
+              <div class="faq-answer">Yes! You can earn rewards points with every purchase.</div>
+            </div>
+            <div class="faq">
+              <div class="faq-title">
+                <span>Can I track my order after it's been placed?</span>
+                <span class="icon">+</span>
+              </div>
+              <div class="faq-answer">Tracking details will be emailed to you once your order ships.</div>
+            </div>
+            <div class="faq">
+              <div class="faq-title">
+                <span>What should I do if I receive a damaged item?</span>
+                <span class="icon">+</span>
+              </div>
+              <div class="faq-answer">Contact our support team within 7 days of receiving your package.</div>
+            </div>
+            <div class="faq">
+              <div class="faq-title">
+                <span>How can I monitor the status of my order after I place it?</span>
+                <span class="icon">+</span>
+              </div>
+              <div class="faq-answer">You'll receive email updates with shipping and delivery info.</div>
+            </div>
+            <div class="faq">
+              <div class="faq-title">
+                <span>Is it possible to keep an eye on my order once it's confirmed?</span>
+                <span class="icon">+</span>
+              </div>
+              <div class="faq-answer">Yes, tracking links are sent to your email upon confirmation.</div>
+            </div>
+          </div>
+        </div>
+       </div>
+     </div>
+
+
+    <script>
+      const faqs = document.querySelectorAll('.faq');
+  
+      faqs.forEach(faq => {
+        const title = faq.querySelector('.faq-title');
+        title.addEventListener('click', () => {
+          faqs.forEach(f => {
+            if (f !== faq) {
+              f.classList.remove('open');
+              f.querySelector('.faq-answer').style.display = 'none';
+              f.querySelector('.icon').textContent = '+';
+            }
+          });
+          const answer = faq.querySelector('.faq-answer');
+          const icon = faq.querySelector('.icon');
+          const isOpen = faq.classList.contains('open');
+          faq.classList.toggle('open');
+          answer.style.display = isOpen ? 'none' : 'block';
+          icon.textContent = isOpen ? '+' : '–';
+        });
+      });
+    </script>
+
+  </body>
+</html>

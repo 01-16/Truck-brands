@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Costumer_Section</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  </head>
+  <body>
+
+    <div class="costumer_container">
+      <div class="costumer_data_wrapper">
+
+        <div class="costumer_header">
+          <h1>Why Customized Books</h1>
+        </div>
+        
+        <div class="costumer_slider_wrapper">
+          <div class="costumer_slider">
+            
+            <div class="swiper mySwiper workSlider">
+              <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                  <div class="costumer_card">
+                    <img src="images/book-1.png" alt="">
+                    <div class="costumer_card_text">
+                      <p>"Children's representation in literature and media plays a <strong class="bold">strongsignificant role in child development and growth</strong> because it helps children to understand the reality they live in"</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="swiper-slide">
+                  <div class="costumer_card">
+                    <img src="images/book-1.png" alt="">
+                    <div class="costumer_card_text">
+                      <p>"Children's representation in literature and media plays a <strong class="bold">strongsignificant role in child development and growth</strong> because it helps children to understand the reality they live in"</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="costumer_card">
+                    <img src="images/book-1.png" alt="">
+                    <div class="costumer_card_text">
+                      <p>"Children's representation in literature and media plays a <strong class="bold">strongsignificant role in child development and growth</strong> because it helps children to understand the reality they live in"</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+              <div class="swiper-button-next cus_next"><i class="fa-solid fa-circle-play"></i></div>
+              <div class="swiper-button-prev cus_prev"><i class="fa-solid fa-circle-play play_left"></i></div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Initialize Swiper -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var swiper = new Swiper(".workSlider", {
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 1,
+          spaceBetween: 20,
+        },
+        650: {
+          slidesPerView: 2,
+          spaceBetween: 20,
+        },
+        950: {
+          slidesPerView: 3,
+          spaceBetween: 25,
+        },
+      },
+    });
+  });
+</script>
+
+  </body>
+</html>
